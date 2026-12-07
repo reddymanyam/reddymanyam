@@ -38,6 +38,8 @@ focus:
   - CI/CD & GitOps Automation
   - Infrastructure as Code
   - Production Operations
+  - Shell scripting and Linux
+  - python programming 
 ```
 
 AWS and DevOps-focused Software Engineer with 3+ years of experience in containerization, Kubernetes, CI/CD, cloud deployments, and Linux-based application operations. Hands-on experience deploying containerized microservices on AWS EKS using Docker and Kubernetes, building CI/CD pipelines with Jenkins and GitHub Actions, and implementing GitOps workflows with ArgoCD. Experienced in production deployment and operations of Voice AI platforms, Kubernetes-based security platforms, and sensitive-data discovery systems for Oracle Database and BigQuery. Strong programming background in Python, JavaScript, React.js, and Node.js, with practical experience in automation, troubleshooting, persistent storage, and cloud-native application deployment.
